@@ -637,7 +637,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxufJrdolf3PacbKTW9QCmxWgY-qmfthhA": {
-    "t": 1797177849.5345626,
+    "t": 1797177974.2441444,
     "likes": 19000.0,
     "comments": null,
     "rate_history": [
@@ -3686,7 +3686,7 @@
       0.0,
       49.00945628356404
     ],
-    "fail_count": 21481
+    "fail_count": 21482
   },
   "https://www.youtube.com/post/UgkxDVLPzMOmb0YQ0KL7ZxNBEWX-o68m8DKm": {
     "t": 1790902816.8443196,
@@ -3882,7 +3882,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 19097
+    "fail_count": 19098
   },
   "https://www.youtube.com/post/UgkxGjtva2DVOlvneMPITUdf4lGBic5DtdEh": {
     "t": 1791102614.283547,
@@ -6097,7 +6097,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/Ugkx97ZbQMvQXpcf25Ifkb09TJqL6bYiZRCs": {
-    "t": 1797177849.8915164,
+    "t": 1797177974.5546987,
     "likes": 7300.0,
     "comments": null,
     "rate_history": [
@@ -6125,7 +6125,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxU1gZ0pdaEwvbq3XJrcWkP1A62y1ZZ7ry": {
-    "t": 1797177850.052026,
+    "t": 1797177974.7076612,
     "likes": 3200.0,
     "comments": null,
     "rate_history": [
@@ -6178,14 +6178,13 @@
       0.0,
       0.0
     ],
-    "fail_count": 482
+    "fail_count": 483
   },
   "https://www.youtube.com/post/UgkxcmA6-GWSSWqLZmqpZKQMwasR9IX1LmOX": {
-    "t": 1797177850.3291423,
+    "t": 1797177974.9518309,
     "likes": 5700.0,
     "comments": null,
     "rate_history": [
-      0.0,
       0.0,
       0.0,
       0.0,
@@ -6204,12 +6203,13 @@
       0.0,
       0.0,
       0.0,
-      49.905859491193816
+      49.905859491193816,
+      0.0
     ],
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxzMEXQpID24kNObzUPI0cz6ota_kY9uLo": {
-    "t": 1797177850.686358,
+    "t": 1797177975.0891023,
     "likes": 3600.0,
     "comments": null,
     "rate_history": [
@@ -6231,8 +6231,8 @@
       0.0,
       0.0,
       0.0,
-      0.0,
-      49.87541256382161
+      49.87541256382161,
+      0.0
     ],
     "fail_count": 0
   }
