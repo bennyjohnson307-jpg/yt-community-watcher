@@ -637,7 +637,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxufJrdolf3PacbKTW9QCmxWgY-qmfthhA": {
-    "t": 1797254289.6697242,
+    "t": 1797254413.0387368,
     "likes": 19000.0,
     "comments": null,
     "rate_history": [
@@ -3686,7 +3686,7 @@
       0.0,
       49.00945628356404
     ],
-    "fail_count": 22119
+    "fail_count": 22120
   },
   "https://www.youtube.com/post/UgkxDVLPzMOmb0YQ0KL7ZxNBEWX-o68m8DKm": {
     "t": 1790902816.8443196,
@@ -3882,7 +3882,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 19735
+    "fail_count": 19736
   },
   "https://www.youtube.com/post/UgkxGjtva2DVOlvneMPITUdf4lGBic5DtdEh": {
     "t": 1791102614.283547,
@@ -6097,7 +6097,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/Ugkx97ZbQMvQXpcf25Ifkb09TJqL6bYiZRCs": {
-    "t": 1797254289.9987962,
+    "t": 1797254413.45292,
     "likes": 7300.0,
     "comments": null,
     "rate_history": [
@@ -6125,7 +6125,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxU1gZ0pdaEwvbq3XJrcWkP1A62y1ZZ7ry": {
-    "t": 1797254290.1742837,
+    "t": 1797254413.6327991,
     "likes": 3200.0,
     "comments": null,
     "rate_history": [
@@ -6178,7 +6178,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 1120
+    "fail_count": 1121
   },
   "https://www.youtube.com/post/UgkxcmA6-GWSSWqLZmqpZKQMwasR9IX1LmOX": {
     "t": 1797208212.177681,
@@ -6237,11 +6237,10 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxcOo4s67xUsYhDSG3rBCx4PKDaXwosfG9": {
-    "t": 1797254290.4138362,
+    "t": 1797254413.9390805,
     "likes": 4800.0,
     "comments": null,
     "rate_history": [
-      0.0,
       0.0,
       0.0,
       0.0,
@@ -6260,16 +6259,16 @@
       50.98896551843749,
       0.0,
       0.0,
+      0.0,
       0.0
     ],
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxnZroxv1HdyV_RIbWI9gRJeKXcCX0BOsg": {
-    "t": 1797254290.542604,
+    "t": 1797254414.13317,
     "likes": 3400.0,
     "comments": null,
     "rate_history": [
-      0.0,
       0.0,
       0.0,
       49.9218981458047,
@@ -6288,7 +6287,8 @@
       0.0,
       0.0,
       0.0,
-      49.897946129585684
+      49.897946129585684,
+      0.0
     ],
     "fail_count": 0
   }
