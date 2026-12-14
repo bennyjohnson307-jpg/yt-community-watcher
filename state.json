@@ -662,7 +662,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 0
+    "fail_count": 1
   },
   "https://www.youtube.com/post/UgkxNUTS1OmTRZIVgyoZH2cjpz_pT0rkh3OG": {
     "t": 1790735413.728322,
@@ -3686,7 +3686,7 @@
       0.0,
       49.00945628356404
     ],
-    "fail_count": 22047
+    "fail_count": 22048
   },
   "https://www.youtube.com/post/UgkxDVLPzMOmb0YQ0KL7ZxNBEWX-o68m8DKm": {
     "t": 1790902816.8443196,
@@ -3882,7 +3882,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 19663
+    "fail_count": 19664
   },
   "https://www.youtube.com/post/UgkxGjtva2DVOlvneMPITUdf4lGBic5DtdEh": {
     "t": 1791102614.283547,
@@ -6097,7 +6097,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/Ugkx97ZbQMvQXpcf25Ifkb09TJqL6bYiZRCs": {
-    "t": 1797245650.3342423,
+    "t": 1797245770.2546244,
     "likes": 7300.0,
     "comments": null,
     "rate_history": [
@@ -6125,7 +6125,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxU1gZ0pdaEwvbq3XJrcWkP1A62y1ZZ7ry": {
-    "t": 1797245650.502905,
+    "t": 1797245770.4287426,
     "likes": 3200.0,
     "comments": null,
     "rate_history": [
@@ -6178,7 +6178,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 1048
+    "fail_count": 1049
   },
   "https://www.youtube.com/post/UgkxcmA6-GWSSWqLZmqpZKQMwasR9IX1LmOX": {
     "t": 1797208212.177681,
@@ -6237,11 +6237,10 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxcOo4s67xUsYhDSG3rBCx4PKDaXwosfG9": {
-    "t": 1797245650.806804,
+    "t": 1797245770.6787128,
     "likes": 4100.0,
     "comments": null,
     "rate_history": [
-      0.0,
       0.0,
       0.0,
       0.0,
@@ -6260,16 +6259,16 @@
       0.0,
       0.0,
       0.0,
+      0.0,
       0.0
     ],
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxnZroxv1HdyV_RIbWI9gRJeKXcCX0BOsg": {
-    "t": 1797245650.9845767,
+    "t": 1797245770.8703163,
     "likes": 2900.0,
     "comments": null,
     "rate_history": [
-      0.0,
       0.0,
       49.58856943598438,
       0.0,
@@ -6287,6 +6286,7 @@
       0.0,
       0.0,
       49.1690043126692,
+      0.0,
       0.0,
       0.0
     ],
