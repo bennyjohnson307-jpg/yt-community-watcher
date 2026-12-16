@@ -637,7 +637,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxufJrdolf3PacbKTW9QCmxWgY-qmfthhA": {
-    "t": 1797398412.1893694,
+    "t": 1797398529.7230976,
     "likes": 19000.0,
     "comments": null,
     "rate_history": [
@@ -3686,7 +3686,7 @@
       0.0,
       49.00945628356404
     ],
-    "fail_count": 23321
+    "fail_count": 23322
   },
   "https://www.youtube.com/post/UgkxDVLPzMOmb0YQ0KL7ZxNBEWX-o68m8DKm": {
     "t": 1790902816.8443196,
@@ -3882,7 +3882,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 20937
+    "fail_count": 20938
   },
   "https://www.youtube.com/post/UgkxGjtva2DVOlvneMPITUdf4lGBic5DtdEh": {
     "t": 1791102614.283547,
@@ -6097,7 +6097,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/Ugkx97ZbQMvQXpcf25Ifkb09TJqL6bYiZRCs": {
-    "t": 1797398412.4123073,
+    "t": 1797398530.1036122,
     "likes": 7300.0,
     "comments": null,
     "rate_history": [
@@ -6125,7 +6125,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxU1gZ0pdaEwvbq3XJrcWkP1A62y1ZZ7ry": {
-    "t": 1797398412.5340083,
+    "t": 1797398530.2649355,
     "likes": 3200.0,
     "comments": null,
     "rate_history": [
@@ -6178,7 +6178,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 2322
+    "fail_count": 2323
   },
   "https://www.youtube.com/post/UgkxcmA6-GWSSWqLZmqpZKQMwasR9IX1LmOX": {
     "t": 1797208212.177681,
@@ -6293,11 +6293,10 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxAK8H5a7uSsCuj88PMkqiWYJx2L5aUWFN": {
-    "t": 1797398412.702712,
+    "t": 1797398530.5303464,
     "likes": 1000.0,
     "comments": null,
     "rate_history": [
-      1.5321229981635418,
       2.515618777133706,
       2.3697516850864058,
       2.626337901324478,
@@ -6316,16 +6315,16 @@
       0.0,
       0.0,
       0.0,
+      0.0,
       0.0
     ],
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxxvSi9D2tcrR42KqRnUvOnGgq0xkYJdfF": {
-    "t": 1797398412.8325722,
+    "t": 1797398530.6768408,
     "likes": 1200.0,
     "comments": null,
     "rate_history": [
-      0.0,
       0.0,
       47.37642335205321,
       0.0,
@@ -6344,7 +6343,8 @@
       0.0,
       0.0,
       0.0,
-      48.804179475962556
+      48.804179475962556,
+      0.0
     ],
     "fail_count": 0
   }
