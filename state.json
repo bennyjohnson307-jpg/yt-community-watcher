@@ -637,7 +637,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxufJrdolf3PacbKTW9QCmxWgY-qmfthhA": {
-    "t": 1798396453.7454374,
+    "t": 1798396571.6548328,
     "likes": 19000.0,
     "comments": null,
     "rate_history": [
@@ -3686,7 +3686,7 @@
       0.0,
       49.00945628356404
     ],
-    "fail_count": 31647
+    "fail_count": 31648
   },
   "https://www.youtube.com/post/UgkxDVLPzMOmb0YQ0KL7ZxNBEWX-o68m8DKm": {
     "t": 1790902816.8443196,
@@ -3882,7 +3882,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 29263
+    "fail_count": 29264
   },
   "https://www.youtube.com/post/UgkxGjtva2DVOlvneMPITUdf4lGBic5DtdEh": {
     "t": 1791102614.283547,
@@ -6097,7 +6097,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/Ugkx97ZbQMvQXpcf25Ifkb09TJqL6bYiZRCs": {
-    "t": 1798396454.0288482,
+    "t": 1798396571.9861827,
     "likes": 7300.0,
     "comments": null,
     "rate_history": [
@@ -6125,7 +6125,7 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxU1gZ0pdaEwvbq3XJrcWkP1A62y1ZZ7ry": {
-    "t": 1798396454.1814692,
+    "t": 1798396572.1288273,
     "likes": 3200.0,
     "comments": null,
     "rate_history": [
@@ -6178,7 +6178,7 @@
       0.0,
       0.0
     ],
-    "fail_count": 10648
+    "fail_count": 10649
   },
   "https://www.youtube.com/post/UgkxcmA6-GWSSWqLZmqpZKQMwasR9IX1LmOX": {
     "t": 1797208212.177681,
@@ -7329,11 +7329,10 @@
     "fail_count": 0
   },
   "https://www.youtube.com/post/Ugkxzg7tPYHRTH5WM_BKSDyk9xGHEMjgcgyU": {
-    "t": 1798396454.4008002,
+    "t": 1798396572.4087176,
     "likes": 5800.0,
     "comments": null,
     "rate_history": [
-      0.0,
       0.0,
       0.0,
       0.0,
@@ -7352,16 +7351,16 @@
       0.0,
       0.0,
       0.0,
+      0.0,
       0.0
     ],
     "fail_count": 0
   },
   "https://www.youtube.com/post/Ugkx5XYKC5fu-b8ZXAbQFDeB5CTD2ncs7sbU": {
-    "t": 1798396454.5387714,
+    "t": 1798396572.5685222,
     "likes": 5800.0,
     "comments": null,
     "rate_history": [
-      56.73886043862075,
       0.0,
       0.0,
       0.0,
@@ -7380,13 +7379,14 @@
       0.0,
       0.0,
       52.07597345426174,
+      0.0,
       0.0
     ],
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxXguufde2EixHvDXd-npoN1-j3MtnVS5u": {
-    "t": 1798396454.7088363,
-    "likes": 1100.0,
+    "t": 1798396572.7712007,
+    "likes": 1200.0,
     "comments": null,
     "rate_history": [
       19.879020432576347,
@@ -7403,13 +7403,14 @@
       18.496055173804873,
       0.0,
       0.0,
-      49.66185714219127
+      49.66185714219127,
+      50.820598363841945
     ],
     "fail_count": 0
   },
   "https://www.youtube.com/post/UgkxGEcozGctONOmVcQmkIclQ9rxZuxFSuHn": {
-    "t": 1798396454.82112,
-    "likes": 326.0,
+    "t": 1798396572.948885,
+    "likes": 338.0,
     "comments": null,
     "rate_history": [
       7.9517979152357725,
@@ -7427,7 +7428,8 @@
       9.558866961455468,
       6.249477311459107,
       5.208054574518947,
-      4.96645294073933
+      4.96645294073933,
+      6.095095427938637
     ],
     "fail_count": 0
   }
